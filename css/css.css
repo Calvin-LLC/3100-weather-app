@@ -1,0 +1,19 @@
+body {
+    min-height: 100vh;
+    background-color: #1a1a2e;
+}
+
+.weather_card {
+    width: 90%;
+}
+
+@media (min-width: 768px) {
+    .weather_card {
+        width: 60%;
+    }
+}
+
+.weather_icon {
+    width: 120px;
+    height: 120px;
+}
